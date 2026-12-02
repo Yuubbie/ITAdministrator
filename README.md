@@ -70,7 +70,7 @@ dir
 | Option | What happened | Result |
 | --- | --- | --- |
 | 1 Performance audit | Report saved, but `'Uptime' is not recognized` and `'CPU...' is not recognized` appeared on screen. | Works, `&` bug |
-| 2 Network scan | Listed about 40 devices on the training network from the ARP cache, plus broadcast/multicast addresses. It reported my "Admin IP" as `192.168.56.1` (the VirtualBox adapter, not my WiFi) and showed no hostnames. The action was not written to the operations log. | Partly works (screenshot kept private because it shows other people's MAC addresses) |
+| 2 Network scan | Listed about 40 devices on the shared guest WiFi I was connected to, from the ARP cache, plus broadcast/multicast addresses. It reported my "Admin IP" as `192.168.56.1` (the VirtualBox adapter, not my WiFi) and showed no hostnames. The action was not written to the operations log. | Partly works (screenshot kept private because it shows other people's MAC addresses) |
 | 3 Services and errors | DHCP, DNS, Event Log, Server and Workstation Running; WinRM and Windows Update Stopped; 5 recent System errors listed. Not written to the operations log. | Works, `&` bug |
 | 4 HTML report | Opened in the browser but showed raw CSS and `^` symbols instead of a styled page. The data (OS, CPU, disk, log) was correct. | Broken layout |
 | 5 → 1 Port check on `127.0.0.1` | `Port 445 : True`, all others (22, 80, 443, 3389, 5985) `False`. This matches the port auditor. | Works |
